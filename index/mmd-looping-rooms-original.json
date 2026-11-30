@@ -1,0 +1,17 @@
+{
+  "registry": "qxbgm-registry/v1",
+  "id": "mmd-looping-rooms-original",
+  "name": "循环之室 · MMD 原曲",
+  "author": "crt106",
+  "description": "为《循环之室》MMD 演出的「外部乐曲」选项提供整曲。音乐作者 rusino，演唱初音未来。替换 10162「厄夜深冥」，卸载可恢复系统曲。",
+  "category": "音乐包",
+  "tags": ["MMD", "循环之室", "单曲"],
+  "version": "1.0.0",
+  "updatedAt": "2026-11-30",
+  "wonderland": {"name": "MMD人偶_P1129B"},
+  "tracks": 1,
+  "package": {
+    "url": "https://github.com/crt106/qxbgm-schemes-wonderland/releases/download/mmd-looping-rooms-v1.0.0/mmd-looping-rooms-10162.qxbgmzip",
+    "sha256": "bb79e8e7b7793f96ad5d1ee2015a3133b893891c24a95965d4c7c72f15435b4a"
+  }
+}
